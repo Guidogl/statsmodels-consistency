@@ -1,0 +1,22 @@
+{
+  "name": "statsmodels-consistency",
+  "owner": {
+    "name": "guidogl",
+    "email": "guidogl@gip.ventures"
+  },
+  "metadata": {
+    "description": "Write and review statsmodels code with one API style and correct intercepts \u2014 formula vs array chosen deliberately, add_constant never forgotten.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "statsmodels-consistency",
+      "description": "Write and review statsmodels code with one API style and correct intercepts \u2014 formula vs array chosen deliberately, add_constant never forgotten.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    }
+  ]
+}
